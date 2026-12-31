@@ -300,23 +300,24 @@
   <p>
     I'm always open to discussing new opportunities,
     interesting projects, and collaborations.
+    <br>
+    Feel free to reach out to me through any of the platforms below.
   </p>
 
-  <a href="https://shaanguptaa.github.io/resume/Sahil_Gupta_Resume.pdf" target="_blank">
+  <a href="https://shaanguptaa.github.io/resume/Sahil_Gupta_Resume.pdf" target="_blank" style="display: inline-block;">
     <img src="https://img.shields.io/badge/Resume-36BCF7?style=for-the-badge&logo=read.cv&logoColor=white" alt="Resume"/>
   </a>
   &nbsp;
-  <a href="https://shaanguptaa.github.io/" target="_blank">
+  <a href="https://shaanguptaa.github.io/" target="_blank" style="display: inline-block;">
     <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
   &nbsp;
-  <a href="https://linkedin.com/in/sahilguptaa" target="_blank">
+  <a href="https://linkedin.com/in/sahilguptaa" target="_blank" style="display: inline-block;">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
-  <a href="mailto:guptasahil670@gmail.com" target="_blank">
+  <a href="mailto:guptasahil670@gmail.com" target="_blank" style="display: inline-block;">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  &nbsp;
 </div>
 <br><hr>
