@@ -172,22 +172,6 @@
         <img src="icons/quickwit.png" width="65" height="65" style="object-fit: contain; display: block;" alt="Quickwit">
         <p>Quickwit</p>
     </td>
-    <td align="center" style="vertical-align: middle;">
-        <picture>
-        <!-- for dark mode -->
-          <source
-            srcset="icons/victoriametrics-light.png"
-            media="(prefers-color-scheme: dark)"
-          />
-        <!-- for light mode -->
-          <source
-            srcset="icons/victoriametrics.png"
-            media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-          />
-          <img width="65" height="65" style="object-fit: contain; display: block;" src="icons/victoriametrics-light.png" alt="VictoriaMetrics" />
-        </picture>
-        <p>VictoriaMetrics</p>
-    </td>
   </tr>
   <tr title="Observability & Monitoring">
     <td align="center" style="vertical-align: middle;">
@@ -302,3 +286,37 @@
 <!-- ![shaanguptaa github-trophies](https://stats.dooboo.io/api/github-trophies?login=shaanguptaa) -->
 
 <hr><br>
+<!-- -----------------------------------
+              Contact Me
+    ------------------------------------ -->
+<div id="contact-me" align="center">
+
+  <p>
+    <img src="icons/point.gif" width="13px"/>
+    &nbsp;<strong>Let's Connect!</strong>&nbsp;
+    <img src="icons/wave.gif" width="17px"/>
+  </p>
+
+  <p>
+    I'm always open to discussing new opportunities,
+    interesting projects, and collaborations.
+  </p>
+
+  <a href="https://shaanguptaa.github.io/resume/Sahil_Gupta_Resume.pdf" target="_blank">
+    <img src="https://img.shields.io/badge/Resume-36BCF7?style=for-the-badge&logo=read.cv&logoColor=white" alt="Resume"/>
+  </a>
+  &nbsp;
+  <a href="https://shaanguptaa.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/sahilguptaa" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="mailto:guptasahil670@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  &nbsp;
+</div>
+<br><hr>
