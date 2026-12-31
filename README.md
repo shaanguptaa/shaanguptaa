@@ -133,15 +133,15 @@
         <picture>
         <!-- for dark mode -->
           <source
-            srcset="https://github-readme-stats.vercel.app/api?username=shaanguptaa&show_icons=true&hide_rank=true&hide_border=true&title_color=36BCF7&theme=github_dark"
+            srcset="https://github-stats-extended.vercel.app/api?username=shaanguptaa&custom_title=Stats&show_icons=true&include_all_commits=true&theme=dark_github&hide_rank=true&hide_border=true&title_color=36BCF7&contribs_include_own_repos=true"
             media="(prefers-color-scheme: dark)"
           />
         <!-- for light mode -->
           <source
-            srcset="https://github-readme-stats.vercel.app/api?username=shaanguptaa&show_icons=true&hide_rank=true&hide_border=true"
+            srcset="https://github-stats-extended.vercel.app/api?username=shaanguptaa&custom_title=Stats&show_icons=true&include_all_commits=true&theme=light_github&hide_rank=true&hide_border=true&contribs_include_own_repos=true"
             media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
           />
-          <img width="40%" src="https://github-readme-stats.vercel.app/api?username=shaanguptaa&show_icons=true&hide_rank=true&hide_border=true&title_color=36BCF7&theme=github_dark" />       
+          <img width="40%" src="https://github-stats-extended.vercel.app/api?username=shaanguptaa&custom_title=Stats&show_icons=true&include_all_commits=true&theme=dark_github&hide_rank=true&hide_border=true&title_color=36BCF7&contribs_include_own_repos=true" />       
           </picture>
     </a>
 <!-- <img width="40%" src="https://github-readme-stats.vercel.app/api?username=shaanguptaa&hide=contribs&show_icons=true&hide_rank=true&hide_border=true&title_color=36BCF7&theme=github_dark" /> -->
@@ -151,15 +151,15 @@
         <picture>
         <!-- for dark mode -->
           <source
-            srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shaanguptaa&layout=compact&hide_border=true&title_color=36BCF7&theme=github_dark"
+            srcset="https://github-stats-extended.vercel.app/api/top-langs?username=shaanguptaa&layout=donut&theme=dark_github&title_color=36BCF7&hide_border=true"
             media="(prefers-color-scheme: dark)"
           />
         <!-- for light mode -->
           <source
-            srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shaanguptaa&layout=compact&hide_border=true"
+            srcset="https://github-stats-extended.vercel.app/api/top-langs?username=shaanguptaa&layout=donut&theme=light_github&hide_border=true"
             media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
           />
-          <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaanguptaa&layout=compact&hide_border=true&title_color=36BCF7&theme=github_dark" />
+          <img width="40%" src="https://github-stats-extended.vercel.app/api/top-langs?username=shaanguptaa&layout=donut&theme=dark_github&title_color=36BCF7&hide_border=true" />
         </picture>
     </a>
 </div>
